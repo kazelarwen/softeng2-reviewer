@@ -1,0 +1,1217 @@
+[
+  {
+    "id": "TXT-001",
+    "sourceNumber": 1,
+    "chapter": 4,
+    "prompt": "What does validation testing ensure?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "All developers have completed their tasks"
+      },
+      {
+        "id": "B",
+        "text": "The source code has no comments"
+      },
+      {
+        "id": "C",
+        "text": "All database tables are deleted"
+      },
+      {
+        "id": "D",
+        "text": "The final integrated system meets user-visible requirements"
+      }
+    ],
+    "correctChoiceId": "D",
+    "correctAnswer": "The final integrated system meets user-visible requirements",
+    "reference": "Slide 33"
+  },
+  {
+    "id": "TXT-002",
+    "sourceNumber": 2,
+    "chapter": 4,
+    "prompt": "Which integration strategy starts with the main control module and moves downward through the hierarchy?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Bottom-up integration"
+      },
+      {
+        "id": "B",
+        "text": "Continuous integration"
+      },
+      {
+        "id": "C",
+        "text": "Top-down integration"
+      },
+      {
+        "id": "D",
+        "text": "Smoke testing"
+      }
+    ],
+    "correctChoiceId": "C",
+    "correctAnswer": "Top-down integration",
+    "reference": "Slide 12"
+  },
+  {
+    "id": "TXT-003",
+    "sourceNumber": 3,
+    "chapter": 4,
+    "prompt": "What is the main purpose of integration testing?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "To verify that combined components work together correctly"
+      },
+      {
+        "id": "B",
+        "text": "To test only individual functions"
+      },
+      {
+        "id": "C",
+        "text": "To create source code"
+      },
+      {
+        "id": "D",
+        "text": "To check the appearance of the software"
+      }
+    ],
+    "correctChoiceId": "A",
+    "correctAnswer": "To verify that combined components work together correctly",
+    "reference": "Slide 10"
+  },
+  {
+    "id": "TXT-004",
+    "sourceNumber": 4,
+    "chapter": 4,
+    "prompt": "What is scenario-based testing driven by?",
+    "choices": [
+      {
+        "id": "B",
+        "text": "Use cases and user interactions"
+      },
+      {
+        "id": "A",
+        "text": "Database structures"
+      },
+      {
+        "id": "D",
+        "text": "Hardware specifications"
+      },
+      {
+        "id": "C",
+        "text": "Programming languages"
+      }
+    ],
+    "correctChoiceId": "B",
+    "correctAnswer": "Use cases and user interactions",
+    "reference": "Slide 32"
+  },
+  {
+    "id": "TXT-005",
+    "sourceNumber": 5,
+    "chapter": 4,
+    "prompt": "What is the main goal of fault-based testing?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "To uncover possible or plausible faults"
+      },
+      {
+        "id": "B",
+        "text": "To check network speed"
+      },
+      {
+        "id": "C",
+        "text": "To test only independent classes"
+      },
+      {
+        "id": "D",
+        "text": "To improve the appearance of the system"
+      }
+    ],
+    "correctChoiceId": "A",
+    "correctAnswer": "To uncover possible or plausible faults",
+    "reference": "Slide 30"
+  },
+  {
+    "id": "TXT-006",
+    "sourceNumber": 6,
+    "chapter": 4,
+    "prompt": "What is used in top-down integration testing to simulate missing lower-level modules?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Drivers"
+      },
+      {
+        "id": "B",
+        "text": "Stubs"
+      },
+      {
+        "id": "C",
+        "text": "Test reports"
+      },
+      {
+        "id": "D",
+        "text": "Databases"
+      }
+    ],
+    "correctChoiceId": "B",
+    "correctAnswer": "Stubs",
+    "reference": "Slide 13"
+  },
+  {
+    "id": "TXT-007",
+    "sourceNumber": 7,
+    "chapter": 4,
+    "prompt": "What testing involves rerunning previously executed tests after software changes?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Smoke testing"
+      },
+      {
+        "id": "B",
+        "text": "Unit testing"
+      },
+      {
+        "id": "C",
+        "text": "Regression testing"
+      },
+      {
+        "id": "D",
+        "text": "Thread-based testing"
+      }
+    ],
+    "correctChoiceId": "C",
+    "correctAnswer": "Regression testing",
+    "reference": "Slide 21"
+  },
+  {
+    "id": "TXT-008",
+    "sourceNumber": 8,
+    "chapter": 4,
+    "prompt": "What is used in bottom-up integration testing to coordinate test-case input and output?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Flowcharts"
+      },
+      {
+        "id": "B",
+        "text": "User stories"
+      },
+      {
+        "id": "C",
+        "text": "Stubs"
+      },
+      {
+        "id": "D",
+        "text": "Drivers"
+      }
+    ],
+    "correctChoiceId": "D",
+    "correctAnswer": "Drivers",
+    "reference": "Slide 16"
+  },
+  {
+    "id": "TXT-009",
+    "sourceNumber": 9,
+    "chapter": 4,
+    "prompt": "What does thread-based testing focus on?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Testing independent classes first"
+      },
+      {
+        "id": "B",
+        "text": "Testing the user interface only"
+      },
+      {
+        "id": "C",
+        "text": "Testing one complete system event or user interaction at a time"
+      },
+      {
+        "id": "D",
+        "text": "Testing only database tables"
+      }
+    ],
+    "correctChoiceId": "C",
+    "correctAnswer": "Testing one complete system event or user interaction at a time",
+    "reference": "Slides 23–25"
+  },
+  {
+    "id": "TXT-010",
+    "sourceNumber": 10,
+    "chapter": 4,
+    "prompt": "Which testing technique checks whether the software performs its specified functions?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Unit testing"
+      },
+      {
+        "id": "B",
+        "text": "Debugging"
+      },
+      {
+        "id": "C",
+        "text": "White-box testing"
+      },
+      {
+        "id": "D",
+        "text": "Black-box testing"
+      }
+    ],
+    "correctChoiceId": "D",
+    "correctAnswer": "Black-box testing",
+    "reference": "Slides 6–7"
+  },
+  {
+    "id": "TXT-011",
+    "sourceNumber": 11,
+    "chapter": 4,
+    "prompt": "What does Continuous Integration (CI) involve?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Delaying code integration until the project ends"
+      },
+      {
+        "id": "B",
+        "text": "Testing software only once"
+      },
+      {
+        "id": "C",
+        "text": "Frequent code merging, usually daily"
+      },
+      {
+        "id": "D",
+        "text": "Removing previously tested modules"
+      }
+    ],
+    "correctChoiceId": "C",
+    "correctAnswer": "Frequent code merging, usually daily",
+    "reference": "Slide 18"
+  },
+  {
+    "id": "TXT-012",
+    "sourceNumber": 12,
+    "chapter": 4,
+    "prompt": "Which testing technique examines the internal workings of the software?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Black-box testing"
+      },
+      {
+        "id": "B",
+        "text": "Acceptance testing"
+      },
+      {
+        "id": "C",
+        "text": "Smoke testing"
+      },
+      {
+        "id": "D",
+        "text": "White-box testing"
+      }
+    ],
+    "correctChoiceId": "D",
+    "correctAnswer": "White-box testing",
+    "reference": "Slide 8"
+  },
+  {
+    "id": "TXT-013",
+    "sourceNumber": 13,
+    "chapter": 4,
+    "prompt": "What is the main purpose of smoke testing?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "To test every line of source code"
+      },
+      {
+        "id": "B",
+        "text": "To check the basic stability of a new build"
+      },
+      {
+        "id": "C",
+        "text": "To test only database security"
+      },
+      {
+        "id": "D",
+        "text": "To replace integration testing"
+      }
+    ],
+    "correctChoiceId": "B",
+    "correctAnswer": "To check the basic stability of a new build",
+    "reference": "Slide 19"
+  },
+  {
+    "id": "TXT-014",
+    "sourceNumber": 14,
+    "chapter": 4,
+    "prompt": "Which integration strategy starts testing with low-level components?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Smoke testing"
+      },
+      {
+        "id": "B",
+        "text": "Bottom-up integration"
+      },
+      {
+        "id": "C",
+        "text": "Top-down integration"
+      },
+      {
+        "id": "D",
+        "text": "Regression testing"
+      }
+    ],
+    "correctChoiceId": "B",
+    "correctAnswer": "Bottom-up integration",
+    "reference": "Slides 16–17"
+  },
+  {
+    "id": "TXT-015",
+    "sourceNumber": 15,
+    "chapter": 4,
+    "prompt": "Which object-oriented integration testing strategy begins by testing independent classes before dependent classes?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Thread-based testing"
+      },
+      {
+        "id": "B",
+        "text": "Fault-based testing"
+      },
+      {
+        "id": "C",
+        "text": "Scenario-based testing"
+      },
+      {
+        "id": "D",
+        "text": "Use-based testing"
+      }
+    ],
+    "correctChoiceId": "D",
+    "correctAnswer": "Use-based testing",
+    "reference": "Slides 23, 26"
+  },
+  {
+    "id": "TXT-016",
+    "sourceNumber": 16,
+    "chapter": 5,
+    "prompt": "Which testing focuses on testing individual software components?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Integration testing"
+      },
+      {
+        "id": "B",
+        "text": "Acceptance testing"
+      },
+      {
+        "id": "C",
+        "text": "System testing"
+      },
+      {
+        "id": "D",
+        "text": "Unit testing"
+      }
+    ],
+    "correctChoiceId": "D",
+    "correctAnswer": "Unit testing",
+    "reference": "Chapter 5, Slide 6"
+  },
+  {
+    "id": "TXT-017",
+    "sourceNumber": 17,
+    "chapter": 5,
+    "prompt": "Which testing technique checks inputs and outputs without examining the internal code?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Basis path testing"
+      },
+      {
+        "id": "B",
+        "text": "Unit testing"
+      },
+      {
+        "id": "C",
+        "text": "White-box testing"
+      },
+      {
+        "id": "D",
+        "text": "Black-box testing"
+      }
+    ],
+    "correctChoiceId": "D",
+    "correctAnswer": "Black-box testing",
+    "reference": "Chapter 4, Slides 6–7"
+  },
+  {
+    "id": "TXT-018",
+    "sourceNumber": 18,
+    "chapter": 5,
+    "prompt": "What is the main purpose of software testing?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "To install software"
+      },
+      {
+        "id": "B",
+        "text": "To design a database"
+      },
+      {
+        "id": "C",
+        "text": "To identify errors in software"
+      },
+      {
+        "id": "D",
+        "text": "To create a program"
+      }
+    ],
+    "correctChoiceId": "C",
+    "correctAnswer": "To identify errors in software",
+    "reference": "Chapter 4, Slides 3–4"
+  },
+  {
+    "id": "TXT-019",
+    "sourceNumber": 19,
+    "chapter": 5,
+    "prompt": "Which activity ensures that software correctly implements a specific function?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Validation"
+      },
+      {
+        "id": "B",
+        "text": "Verification"
+      },
+      {
+        "id": "C",
+        "text": "Debugging"
+      },
+      {
+        "id": "D",
+        "text": "Integration"
+      }
+    ],
+    "correctChoiceId": "B",
+    "correctAnswer": "Verification",
+    "reference": "Chapter 5, Slide 3"
+  },
+  {
+    "id": "TXT-020",
+    "sourceNumber": 20,
+    "chapter": 5,
+    "prompt": "What is the purpose of regression testing?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "To ensure that changes do not break existing functionality"
+      },
+      {
+        "id": "B",
+        "text": "To create new software modules"
+      },
+      {
+        "id": "C",
+        "text": "To test only the user interface"
+      },
+      {
+        "id": "D",
+        "text": "To remove the entire source code"
+      }
+    ],
+    "correctChoiceId": "A",
+    "correctAnswer": "To ensure that changes do not break existing functionality",
+    "reference": "Chapter 4, Slide 21"
+  },
+  {
+    "id": "TXT-021",
+    "sourceNumber": 21,
+    "chapter": 5,
+    "prompt": "In object-oriented software, what is the equivalent of unit testing for conventional software?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Smoke testing"
+      },
+      {
+        "id": "B",
+        "text": "Acceptance testing"
+      },
+      {
+        "id": "C",
+        "text": "System testing"
+      },
+      {
+        "id": "D",
+        "text": "Class testing"
+      }
+    ],
+    "correctChoiceId": "D",
+    "correctAnswer": "Class testing",
+    "reference": "Chapter 5, Slide 31"
+  },
+  {
+    "id": "TXT-022",
+    "sourceNumber": 22,
+    "chapter": 5,
+    "prompt": "What does Boundary Value Analysis (BVA) focus on?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Testing random values only"
+      },
+      {
+        "id": "B",
+        "text": "Testing database connections"
+      },
+      {
+        "id": "C",
+        "text": "Testing values at and near boundaries"
+      },
+      {
+        "id": "D",
+        "text": "Testing the internal code structure"
+      }
+    ],
+    "correctChoiceId": "C",
+    "correctAnswer": "Testing values at and near boundaries",
+    "reference": "Chapter 5, Slide 30"
+  },
+  {
+    "id": "TXT-023",
+    "sourceNumber": 23,
+    "chapter": 5,
+    "prompt": "What does ITG stand for?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Internal Testing Guide"
+      },
+      {
+        "id": "B",
+        "text": "Information Technology Group"
+      },
+      {
+        "id": "C",
+        "text": "integrated Testing Group"
+      },
+      {
+        "id": "D",
+        "text": "independent Test Group"
+      }
+    ],
+    "correctChoiceId": "D",
+    "correctAnswer": "independent Test Group",
+    "reference": "Chapter 5, Slide 4"
+  },
+  {
+    "id": "TXT-024",
+    "sourceNumber": 24,
+    "chapter": 5,
+    "prompt": "What is the main purpose of debugging?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "To create new features"
+      },
+      {
+        "id": "B",
+        "text": "To improve the user interface"
+      },
+      {
+        "id": "C",
+        "text": "To design the database"
+      },
+      {
+        "id": "D",
+        "text": "To remove defects or bugs from software"
+      }
+    ],
+    "correctChoiceId": "D",
+    "correctAnswer": "To remove defects or bugs from software",
+    "reference": "Chapter 5, Slide 14"
+  },
+  {
+    "id": "TXT-025",
+    "sourceNumber": 25,
+    "chapter": 5,
+    "prompt": "Which debugging activity locates the exact part of the code causing a problem?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Information gathering"
+      },
+      {
+        "id": "B",
+        "text": "Fault isolation"
+      },
+      {
+        "id": "C",
+        "text": "Fault correction"
+      },
+      {
+        "id": "D",
+        "text": "Verification"
+      }
+    ],
+    "correctChoiceId": "B",
+    "correctAnswer": "Fault isolation",
+    "reference": "Chapter 5, Slide 15"
+  },
+  {
+    "id": "TXT-026",
+    "sourceNumber": 26,
+    "chapter": 5,
+    "prompt": "What should be prepared before executing the code during testing?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Installation guides"
+      },
+      {
+        "id": "B",
+        "text": "Test cases"
+      },
+      {
+        "id": "C",
+        "text": "User manuals"
+      },
+      {
+        "id": "D",
+        "text": "Project proposals"
+      }
+    ],
+    "correctChoiceId": "B",
+    "correctAnswer": "Test cases",
+    "reference": "Chapter 5, Slide 12"
+  },
+  {
+    "id": "TXT-027",
+    "sourceNumber": 27,
+    "chapter": 5,
+    "prompt": "Which formula is used to calculate cyclomatic complexity?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "V(G) = E + N"
+      },
+      {
+        "id": "B",
+        "text": "V(G) = N - E"
+      },
+      {
+        "id": "C",
+        "text": "V(G) = E x N"
+      },
+      {
+        "id": "D",
+        "text": "V(G) = E - N + 2"
+      }
+    ],
+    "correctChoiceId": "D",
+    "correctAnswer": "V(G) = E - N + 2",
+    "reference": "Chapter 5, Slide 19"
+  },
+  {
+    "id": "TXT-028",
+    "sourceNumber": 28,
+    "chapter": 5,
+    "prompt": "What ensures that the developed software is traceable to customer requirements?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Debugging"
+      },
+      {
+        "id": "B",
+        "text": "Coding"
+      },
+      {
+        "id": "C",
+        "text": "Validation"
+      },
+      {
+        "id": "D",
+        "text": "Verification"
+      }
+    ],
+    "correctChoiceId": "C",
+    "correctAnswer": "Validation",
+    "reference": "Chapter 5, Slide 3"
+  },
+  {
+    "id": "TXT-029",
+    "sourceNumber": 29,
+    "chapter": 5,
+    "prompt": "Which is the correct testing progression?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Integration → Unit → System → Validation"
+      },
+      {
+        "id": "B",
+        "text": "Unit → Integration → Validation → System"
+      },
+      {
+        "id": "C",
+        "text": "System → Unit → Integration → Validation"
+      },
+      {
+        "id": "D",
+        "text": "Validation → System → Unit → Integration"
+      }
+    ],
+    "correctChoiceId": "B",
+    "correctAnswer": "Unit → Integration → Validation → System",
+    "reference": "Chapter 5, Slides 5–6"
+  },
+  {
+    "id": "TXT-030",
+    "sourceNumber": 30,
+    "chapter": 5,
+    "prompt": "Which testing technique examines the internal structure and logic of the software?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Black-box testing"
+      },
+      {
+        "id": "B",
+        "text": "White-box testing"
+      },
+      {
+        "id": "C",
+        "text": "Usability testing"
+      },
+      {
+        "id": "D",
+        "text": "Acceptance testing"
+      }
+    ],
+    "correctChoiceId": "B",
+    "correctAnswer": "White-box testing",
+    "reference": "Chapter 4, Slides 8–9"
+  },
+  {
+    "id": "TXT-031",
+    "sourceNumber": 31,
+    "chapter": 6,
+    "prompt": "In software reengineering, what is the primary purpose of inventory analysis?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "To write automated unit tests for every module"
+      },
+      {
+        "id": "B",
+        "text": "To train end users on new interfaces"
+      },
+      {
+        "id": "C",
+        "text": "To analyze and prioritize applications to select candidates for reengineering"
+      },
+      {
+        "id": "D",
+        "text": "To delete all legacy databases"
+      }
+    ],
+    "correctChoiceId": "C",
+    "correctAnswer": "To analyze and prioritize applications to select candidates for reengineering",
+    "reference": "Slide 10"
+  },
+  {
+    "id": "TXT-032",
+    "sourceNumber": 32,
+    "chapter": 6,
+    "prompt": "Which document restructuring approach is recommended when documentation must be updated but resources are limited?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Discard all existing technical notes permanently"
+      },
+      {
+        "id": "B",
+        "text": "Document when touched"
+      },
+      {
+        "id": "C",
+        "text": "Delay documentation until after retirement"
+      },
+      {
+        "id": "D",
+        "text": "Rewrite every manual from scratch immediately"
+      }
+    ],
+    "correctChoiceId": "B",
+    "correctAnswer": "Document when touched",
+    "reference": "Slide 11"
+  },
+  {
+    "id": "TXT-033",
+    "sourceNumber": 33,
+    "chapter": 6,
+    "prompt": "Which of the following is one of the four key drivers of Business Process Reengineering (BPR)?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Hardware obsolescence"
+      },
+      {
+        "id": "B",
+        "text": "Cost reduction"
+      },
+      {
+        "id": "C",
+        "text": "Code obfuscation"
+      },
+      {
+        "id": "D",
+        "text": "Manual data entry"
+      }
+    ],
+    "correctChoiceId": "B",
+    "correctAnswer": "Cost reduction",
+    "reference": "Slide 6"
+  },
+  {
+    "id": "TXT-034",
+    "sourceNumber": 34,
+    "chapter": 6,
+    "prompt": "Which statement reflects a core principle of Business Process Reengineering (BPR)?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Capture data once, at its source"
+      },
+      {
+        "id": "B",
+        "text": "Re-enter the same data at every process stage"
+      },
+      {
+        "id": "C",
+        "text": "Separate decision-making from where work happens"
+      },
+      {
+        "id": "D",
+        "text": "Organize around isolated tasks rather than outcomes"
+      }
+    ],
+    "correctChoiceId": "A",
+    "correctAnswer": "Capture data once, at its source",
+    "reference": "Slide 8"
+  },
+  {
+    "id": "TXT-035",
+    "sourceNumber": 35,
+    "chapter": 6,
+    "prompt": "In the reverse engineering process, what is produced immediately after dirty source code is restructured?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "User acceptance test plan"
+      },
+      {
+        "id": "B",
+        "text": "Deployment script"
+      },
+      {
+        "id": "C",
+        "text": "Final specification"
+      },
+      {
+        "id": "D",
+        "text": "Clean source code"
+      }
+    ],
+    "correctChoiceId": "D",
+    "correctAnswer": "Clean source code",
+    "reference": "Slide 12"
+  },
+  {
+    "id": "TXT-036",
+    "sourceNumber": 36,
+    "chapter": 6,
+    "prompt": "According to the forward engineering guidelines, how much more expensive can it be to maintain one line of source code compared to its initial development?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "100 to 200 times"
+      },
+      {
+        "id": "B",
+        "text": "2 to 4 times"
+      },
+      {
+        "id": "C",
+        "text": "20 to 40 times"
+      },
+      {
+        "id": "D",
+        "text": "Half the cost"
+      }
+    ],
+    "correctChoiceId": "C",
+    "correctAnswer": "20 to 40 times",
+    "reference": "Slide 15"
+  },
+  {
+    "id": "TXT-037",
+    "sourceNumber": 37,
+    "chapter": 6,
+    "prompt": "What should support personnel have access to when an operational defect is encountered?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "End-user billing records"
+      },
+      {
+        "id": "B",
+        "text": "Only the original system requirements document"
+      },
+      {
+        "id": "C",
+        "text": "A database of previously encountered defects, their causes, and cures"
+      },
+      {
+        "id": "D",
+        "text": "Unreviewed source code snapshots"
+      }
+    ],
+    "correctChoiceId": "C",
+    "correctAnswer": "A database of previously encountered defects, their causes, and cures",
+    "reference": "Slide 4"
+  },
+  {
+    "id": "TXT-038",
+    "sourceNumber": 38,
+    "chapter": 6,
+    "prompt": "What does software supportability primarily refer to?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Replacing user manuals with video tutorials"
+      },
+      {
+        "id": "B",
+        "text": "Rewriting legacy code into a new programming language"
+      },
+      {
+        "id": "C",
+        "text": "Removing all user customization options"
+      },
+      {
+        "id": "D",
+        "text": "Supporting a software system over its whole product life"
+      }
+    ],
+    "correctChoiceId": "D",
+    "correctAnswer": "Supporting a software system over its whole product life",
+    "reference": "Slide 4"
+  },
+  {
+    "id": "TXT-039",
+    "sourceNumber": 39,
+    "chapter": 6,
+    "prompt": "Which activity comes immediately after Business definition in the Business Process Reengineering cycle?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Process identification"
+      },
+      {
+        "id": "B",
+        "text": "Refinement and instantiation"
+      },
+      {
+        "id": "C",
+        "text": "Process evaluation"
+      },
+      {
+        "id": "D",
+        "text": "Prototyping"
+      }
+    ],
+    "correctChoiceId": "A",
+    "correctAnswer": "Process identification",
+    "reference": "Slides 6–7"
+  },
+  {
+    "id": "TXT-040",
+    "sourceNumber": 40,
+    "chapter": 6,
+    "prompt": "During which BPR activity are use-cases prepared for each process that is to be redesigned?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Process specification and design"
+      },
+      {
+        "id": "B",
+        "text": "Inventory analysis"
+      },
+      {
+        "id": "C",
+        "text": "Data restructuring"
+      },
+      {
+        "id": "D",
+        "text": "Business definition"
+      }
+    ],
+    "correctChoiceId": "A",
+    "correctAnswer": "Process specification and design",
+    "reference": "Slide 6"
+  },
+  {
+    "id": "TXT-041",
+    "sourceNumber": 41,
+    "chapter": 6,
+    "prompt": "What happens during code restructuring?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Violations of structured programming constructs are noted and the code is restructured"
+      },
+      {
+        "id": "B",
+        "text": "Business goals and profit margins are redefined"
+      },
+      {
+        "id": "C",
+        "text": "Office layouts are redesigned for collaboration"
+      },
+      {
+        "id": "D",
+        "text": "Customer support tickets are archived"
+      }
+    ],
+    "correctChoiceId": "A",
+    "correctAnswer": "Violations of structured programming constructs are noted and the code is restructured",
+    "reference": "Slide 13"
+  },
+  {
+    "id": "TXT-042",
+    "sourceNumber": 42,
+    "chapter": 6,
+    "prompt": "Why should development productivity be higher than average during forward engineering of a reengineered system?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "A prototype of the software already exists"
+      },
+      {
+        "id": "B",
+        "text": "Legacy data structures never change"
+      },
+      {
+        "id": "C",
+        "text": "Requirements never evolve after release"
+      },
+      {
+        "id": "D",
+        "text": "No testing is needed after changes"
+      }
+    ],
+    "correctChoiceId": "A",
+    "correctAnswer": "A prototype of the software already exists",
+    "reference": "Slide 15"
+  },
+  {
+    "id": "TXT-043",
+    "sourceNumber": 43,
+    "chapter": 6,
+    "prompt": "Which characteristic is exhibited by maintainable software?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Dependence on undocumented workarounds"
+      },
+      {
+        "id": "B",
+        "text": "Effective modularity"
+      },
+      {
+        "id": "C",
+        "text": "Complete absence of coding standards"
+      },
+      {
+        "id": "D",
+        "text": "High coupling across unrelated modules"
+      }
+    ],
+    "correctChoiceId": "B",
+    "correctAnswer": "Effective modularity",
+    "reference": "Slide 3"
+  },
+  {
+    "id": "TXT-044",
+    "sourceNumber": 44,
+    "chapter": 6,
+    "prompt": "Which three areas are analyzed when extracting abstractions during reverse engineering?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Pricing, licensing, and legal"
+      },
+      {
+        "id": "B",
+        "text": "Hardware, cabling, and power"
+      },
+      {
+        "id": "C",
+        "text": "Processing, interface, and database"
+      },
+      {
+        "id": "D",
+        "text": "Marketing, sales, and HR"
+      }
+    ],
+    "correctChoiceId": "C",
+    "correctAnswer": "Processing, interface, and database",
+    "reference": "Slide 12"
+  },
+  {
+    "id": "TXT-045",
+    "sourceNumber": 45,
+    "chapter": 6,
+    "prompt": "Which example illustrates a weak data structure that would be targeted during data restructuring?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Flat files used where a relational approach would simplify processing"
+      },
+      {
+        "id": "B",
+        "text": "Well-normalized tables with clear relationships"
+      },
+      {
+        "id": "C",
+        "text": "Properly indexed records with consistent attributes"
+      },
+      {
+        "id": "D",
+        "text": "Validated schemas documented in the design model"
+      }
+    ],
+    "correctChoiceId": "A",
+    "correctAnswer": "Flat files used where a relational approach would simplify processing",
+    "reference": "Slide 14"
+  }
+]
